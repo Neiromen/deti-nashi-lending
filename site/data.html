@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Все таблицы — исследование фонда «Дети наши», 2025</title>
+<meta name="description" content="Подробные таблицы исследования выпускников детских домов Смоленской области 2025 года со ссылками на страницы исходного отчёта.">
+<meta name="theme-color" content="#005251">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/logo.png" alt="Дети наши" width="52" height="42"><span>Благотворительный фонд<br>Исследование · 2025</span></a>
+    <nav aria-label="Разделы сайта">
+      <a href="index.html">← Путь</a>
+      <a href="data.html" aria-current="page">Таблицы</a>
+      <a class="cta" href="assets/issledovanie-2025.pdf" download="Дети-наши-Исследование-2025.pdf">Отчёт PDF ↓</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="dhead">
+    <div class="wrap">
+      <p class="eyebrow">Раздел для тех, кто работает с данными</p>
+      <h1>Все таблицы исследования</h1>
+      <p class="lead" id="dlead">Каждая таблица и рисунок отчёта — с переключением «таблица / график», выгрузкой в CSV и ссылкой на страницу исходного PDF, которая открывается рядом.</p>
+      <div class="dtools">
+        <input type="search" id="q" placeholder="Найти показатель: жильё, наставник, стипендия…" aria-label="Поиск по таблицам">
+        <div class="seg" role="tablist" aria-label="Вид по умолчанию" id="viewAll">
+          <button type="button" role="tab" aria-selected="true" data-v="table">Таблицы</button>
+          <button type="button" role="tab" aria-selected="false" data-v="chart">Графики</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap dlayout">
+    <nav class="dnav" id="dnav" aria-label="Темы"></nav>
+    <div id="dmain">
+      <section class="dsec" id="compare">
+        <h2>Сравнение групп благополучия</h2>
+        <a class="back" href="index.html#groups">← Группы на пути выпускника</a>
+        <div class="card"><div id="explorer"></div></div>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Исследование «Социальная адаптация выпускников детских домов: оценка влияния программ комплексной поддержки фонда «Дети наши»», июнь — июль 2025, n = 127. Проценты — среди ответивших на соответствующий вопрос или указанной подгруппы. «Нужные подарки» — отдельный опрос 2026 года (23 ответа).</p>
+    <p>Исследование проведено с использованием гранта Президента Российской Федерации, предоставленного Фондом президентских грантов.</p>
+  </div>
+</footer>
+
+<script src="assets/data.js"></script>
+<script src="assets/ui.js"></script>
+<script src="assets/tables.js"></script>
+</body>
+</html>
